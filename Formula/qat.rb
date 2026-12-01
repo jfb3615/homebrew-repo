@@ -1,7 +1,7 @@
 class Qat < Formula
   desc "The QAT Package for computation in the physical sciences"
   homepage "qat.pitt.edu"
-  url "https://github.com/jfb3615/qat/archive/refs/tags/6.1.6.tar.gz"
+  url "https://github.com/jfb3615/qat/archive/refs/tags/6.1.7.tar.gz"
   sha256 "769e2f94d24781d10e6d9a36e9ccd73923f2425dc478f5211f8f9eddf6c96e04"
   depends_on 'qt' 
   depends_on 'eigen' 
