@@ -1,5 +1,5 @@
 class Hackathon2026 < Formula
-  desc "The Hackathon2026 package by students in Computational Physics at the University of Pittsburgh""
+  desc "The Hackathon2026 package by students in Computational Physics at the University of Pittsburgh"
   homepage "https://github.com/jfb3615/HACKATHON2026"
   url "https://github.com/jfb3615/HACKATHON2026/archive/refs/tags/1.0.tar.gz"
   sha256 "50d92cfea84cff8131d2bf08602982ae9e38ccc4ec1aa7bca3f96890a39fdd35"
